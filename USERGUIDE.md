@@ -595,6 +595,7 @@ PrefixText, SuffixText and PincodeLength are optional. If specified, PincodeLeng
 
 ### Verify pincode
 This example shows how to verify the pincode sent in the previous step and entered on a web page by the user. Use the TransactionId provided in the previous step.
+Pincode is valid for five minutes.
 #### Request
 ```
 bool success = await serviceClient.VerifyPinCodeAsync(pincode.TransactionId, pin);
